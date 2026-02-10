@@ -4,4 +4,3 @@ To create this project, we use the React framework with Vite, along with npm pac
 # How to Run The Frontend Locally
 [Steps to run local dev]
 
-# Documentation
