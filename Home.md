@@ -1,7 +1,7 @@
-Welcome to the CS4135-Software-Architecture wiki!
+Welcome to the wiki of Get In Touch!
 
 # About
-About the project
+Get In Touch is a project created for CS4135 Software Architecture in the University of Limerick. We created it with the aim to make it easier for students to contact people in the university, such as lecturers, staff, and student officers. This repository includes the frontend application and backend server, visit their respective wiki pages to find out more!
 
 # Contributors
 [Aron Calvert](https://github.com/AronCalvert) \
