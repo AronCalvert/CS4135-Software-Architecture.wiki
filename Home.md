@@ -5,7 +5,7 @@ Get In Touch is a project created for CS4135 Software Architecture in the Univer
 
 ## Contributors
 
-| Name | Contributions |
+| Name | Roles |
 |----|----| 
 [Aron Calvert](https://github.com/AronCalvert) | Backend
 [Leo O'Shea](https://github.com/VenturiVen) | Frontend, Wiki
