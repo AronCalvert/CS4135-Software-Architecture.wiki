@@ -14,6 +14,13 @@ Get In Touch Backend is a REST API built with Spring Boot for CS4135 Software Ar
 
 ---
 
+## Related Wikis
+
+- [Infrastructure](https://github.com/AronCalvert/GetInTouch-infra/wiki)
+- [Frontend](https://github.com/VenturiVen/GetInTouch-Frontend/wiki)
+
+---
+
 ## Contributors
 
 | Name | Role |
