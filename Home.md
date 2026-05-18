@@ -1,18 +1,25 @@
-Welcome to the GetinTouch-Backend wiki!
+# GetInTouch — Backend Documentation
 
-## About
-Get In Touch is a project created for CS4135 Software Architecture in the University of Limerick. We created it with the aim to make it easier for students to contact people in the university, such as lecturers, staff, and student officers.
+Get In Touch is a REST API built with Spring Boot for CS4135 Software Architecture at the University of Limerick. It powers a platform that makes it easier for students to contact lecturers, staff, and student officers — handling authentication, scheduling, meetings, and messaging.
+
+---
+
+## Pages
+
+- [Overview](Backend-Overview) — Tech stack and project summary
+- [Architecture](Backend-Architecture) — Package structure, data model, entity relationships
+- [Security](Backend-Security) — JWT authentication, roles, and access control
+- [API Reference](Backend-API-Reference) — All REST endpoints with request/response examples
+- [Configuration](Backend-Configuration) — Environment variables and running locally
+
+---
 
 ## Contributors
 
-| Name | Roles |
-|----|----|
-[Aron Calvert](https://github.com/AronCalvert) | Backend
-[Leo O'Shea](https://github.com/VenturiVen) | Frontend, Wiki
-[Eric Lonergan](https://github.com/Eric1642) | Backend
-[Luke Minogue](https://github.com/LM-22347526) | Backend
-[Raid Mouras](https://github.com/RaidMouras) | Frontend
-
-## 
-
-© 2026 Aron Calvert, Leo O'Shea, Eric Lonergan, Luke Minogue, & Raid Mouras. All rights reserved. 
+| Name | Role |
+|---|---|
+| [Aron Calvert](https://github.com/AronCalvert) | Backend |
+| [Leo O'Shea](https://github.com/VenturiVen) | Frontend, Wiki |
+| [Eric Lonergan](https://github.com/Eric1642) | Backend |
+| [Luke Minogue](https://github.com/LM-22347526) | Backend |
+| [Raid Mouras](https://github.com/RaidMouras) | Frontend |

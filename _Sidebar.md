@@ -1,10 +1,8 @@
 ## Backend
 
-- [Backend Documentation](Backend-Documentation)
-  - [Overview](Backend-Overview)
-  - [Architecture](Backend-Architecture)
-  - [Security](Backend-Security)
-  - [API Reference](Backend-API-Reference)
-  - [Configuration](Backend-Configuration)
-
-
+- [Home](Home)
+- [Overview](Backend-Overview)
+- [Architecture](Backend-Architecture)
+- [Security](Backend-Security)
+- [API Reference](Backend-API-Reference)
+- [Configuration](Backend-Configuration)
