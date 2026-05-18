@@ -1,6 +1,6 @@
 # GetInTouch — Backend Documentation
 
-Get In Touch is a REST API built with Spring Boot for CS4135 Software Architecture at the University of Limerick. It powers a platform that makes it easier for students to contact lecturers, staff, and student officers — handling authentication, scheduling, meetings, and messaging.
+Get In Touch Backend is a REST API built with Spring Boot for CS4135 Software Architecture at the University of Limerick. It powers a platform that makes it easier for students to contact lecturers, staff, and student officers it handles authentication, scheduling, meetings, and messaging.
 
 ---
 
